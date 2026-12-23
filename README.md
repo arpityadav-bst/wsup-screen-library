@@ -1,8 +1,10 @@
-# wsup.ai — Screen Library & Design System
+<img src="https://raw.githubusercontent.com/arpityadav-bst/arpityadav-bst/main/art/banner-wsup.webp" width="100%" alt="WSUP.ai: the screen library and living design system of an AI character platform" />
+
+**[Open the live library](https://wsup-screen-library.vercel.app)** &nbsp; **[The story](https://appyships.pages.dev/work/wsup)** &nbsp; **[More of my work](https://appyships.pages.dev)**
 
 A production-grade UI screen library and living design system for [wsup.ai](https://wsup.ai), an AI character chat platform. Built with Next.js, React, TypeScript, and Tailwind CSS.
 
-This isn't a Figma file — it's a **running, deployable reference** that serves as the single source of truth for design tokens, components, patterns, and screen layouts.
+This isn't a Figma file, it's a **running, deployable reference** that serves as the single source of truth for design tokens, components, patterns, and screen layouts.
 
 <img src="docs/screenshots/explore.png" width="100%" />
 
@@ -14,14 +16,14 @@ This isn't a Figma file — it's a **running, deployable reference** that serves
 | **Explore** | ✅ | ✅ | Character discovery grid with category tabs, search, and filters |
 | **Chat** | ✅ | ✅ | AI character conversation with sidebar, dormancy states, and coachmarks |
 | **Profile** | ✅ | ✅ | User profile with character lifecycle dashboard, badges, stats |
-| **Edit Character** | ✅ | — | Character creation and editing form |
-| **Login** | ✅ | — | Authentication flow |
-| **Email Templates** | ✅ | — | Dark-themed dormancy notification emails |
-| **Style Guide** | ✅ | — | Living documentation with 4 tabs and 25+ sections |
+| **Edit Character** | ✅ |, | Character creation and editing form |
+| **Login** | ✅ |, | Authentication flow |
+| **Email Templates** | ✅ |, | Dark-themed dormancy notification emails |
+| **Style Guide** | ✅ |, | Living documentation with 4 tabs and 25+ sections |
 
 ### Design System
 
-**62 custom components** across 5 categories — no external UI library dependencies.
+**62 custom components** across 5 categories, no external UI library dependencies.
 
 | Category | Count | Examples |
 |----------|-------|---------|
@@ -33,7 +35,7 @@ This isn't a Figma file — it's a **running, deployable reference** that serves
 
 ### Token System
 
-Every visual property is tokenized — zero hardcoded values.
+Every visual property is tokenized, zero hardcoded values.
 
 | Token Type | Count | Examples |
 |------------|-------|---------|
@@ -57,7 +59,7 @@ The agent reads 9 knowledge files containing:
 
 **Result:** Screen design time dropped from **4 hours to 20 minutes**.
 
-The agent doesn't use screenshots or Figma — it designs from accumulated knowledge of how the designer thinks.
+The agent doesn't use screenshots or Figma, it designs from accumulated knowledge of how the designer thinks.
 
 ## Screenshots
 
@@ -82,7 +84,7 @@ The agent doesn't use screenshots or Figma — it designs from accumulated knowl
 - **Framework:** Next.js 14 (App Router)
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS 3.4 with custom token config
-- **Components:** 100% custom — no UI library (no shadcn, no MUI)
+- **Components:** 100% custom, no UI library (no shadcn, no MUI)
 - **Fonts:** Custom (loaded via Next.js font optimization)
 - **Deployment:** Vercel with PR preview branches
 
@@ -135,4 +137,4 @@ src/
 
 ## Author
 
-**Arpit Yadav** — AI-Native Product Designer
+**Arpit Yadav**, AI-Native Product Designer
