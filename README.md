@@ -16,10 +16,10 @@ This isn't a Figma file, it's a **running, deployable reference** that serves as
 | **Explore** | ✅ | ✅ | Character discovery grid with category tabs, search, and filters |
 | **Chat** | ✅ | ✅ | AI character conversation with sidebar, dormancy states, and coachmarks |
 | **Profile** | ✅ | ✅ | User profile with character lifecycle dashboard, badges, stats |
-| **Edit Character** | ✅ |, | Character creation and editing form |
-| **Login** | ✅ |, | Authentication flow |
-| **Email Templates** | ✅ |, | Dark-themed dormancy notification emails |
-| **Style Guide** | ✅ |, | Living documentation with 4 tabs and 25+ sections |
+| **Edit Character** | ✅ | No | Character creation and editing form |
+| **Login** | ✅ | No | Authentication flow |
+| **Email Templates** | ✅ | No | Dark-themed dormancy notification emails |
+| **Style Guide** | ✅ | No | Living documentation with 4 tabs and 25+ sections |
 
 ### Design System
 
