@@ -57,7 +57,7 @@ The agent reads 9 knowledge files containing:
 - **70+ design rules** (spacing, typography, color hierarchy)
 - **Project-specific patterns** (overlay architecture, component reuse, icon standards)
 
-**Result:** Screen design time dropped from **4 hours to 20 minutes**.
+**Result:** Drawing a first screen went from **hours to minutes**.
 
 The agent doesn't use screenshots or Figma, it designs from accumulated knowledge of how the designer thinks.
 
